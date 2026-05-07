@@ -1,5 +1,5 @@
 # 📊 Frontend - Dashboard Pedidos y Facturación
-
+> 🔗 **Backend relacionado:** [microservicio-pedidos-facturacion](https://github.com/mariapaulapico-bit/microservicio-pedidos-facturacion)
 Dashboard React + Vite que consume el microservicio de pedidos y facturación.
 
 ## 🚀 Cómo correrlo
